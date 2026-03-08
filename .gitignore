@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit your API key!)
+.env
+*.key
